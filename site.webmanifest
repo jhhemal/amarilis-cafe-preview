@@ -1,0 +1,25 @@
+{
+  "name": "Amarilis Cafe",
+  "short_name": "Amarilis",
+  "start_url": "/amarilis-cafe-preview/",
+  "display": "browser",
+  "background_color": "#F3E4CF",
+  "theme_color": "#0D4B4E",
+  "icons": [
+    {
+      "src": "/amarilis-cafe-preview/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/amarilis-cafe-preview/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/amarilis-cafe-preview/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
